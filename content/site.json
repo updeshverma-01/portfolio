@@ -1,0 +1,202 @@
+{
+  "meta": {
+    "title": "Updesh Verma | Associate Professor",
+    "description": "Teaching, research and publications of Updesh Verma.",
+    "footer": "Built with Next.js"
+  },
+  "theme": {
+    "primary": "#1e40af",
+    "accent": "#f59e0b",
+    "background": "light",
+    "font": "modern",
+    "layout": "classic",
+    "rounded": true,
+    "effect3d": "none",
+    "spline": ""
+  },
+  "profile": {
+    "name": "Updesh Verma",
+    "role": "Assistant Professor",
+    "institution": "GHRCEM, Jalgaon",
+    "tagline": "I teach data structures and machine learning, and I help students turn ideas into working projects.",
+    "photo": "/profile.jpg",
+    "email": "updesh.verma01@gmail.com",
+    "phone": "9870450904",
+    "location": "Jalgaon, India",
+    "ctaText": "Get in touch",
+    "ctaLink": "#contact",
+    "links": [
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/"
+      },
+      {
+        "label": "Google Scholar",
+        "url": "https://scholar.google.com/"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "id": "about",
+      "type": "text",
+      "title": "About Me",
+      "visible": true,
+      "body": "I have 12 years of teaching experience in undergraduate and postgraduate computer science. My classes focus on hands-on learning: every concept is followed by a small project.\n\nOutside the classroom I mentor student teams for hackathons and coordinate the department's AI club.",
+      "items": []
+    },
+    {
+      "id": "research",
+      "type": "tags",
+      "title": "Research Interests",
+      "visible": true,
+      "body": "",
+      "items": [
+        "Biomedical Signal Processing",
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Sensors",
+        "Data Acquisition",
+        "Data Science",
+        "Data Handling"
+      ]
+    },
+    {
+      "id": "experience",
+      "type": "timeline",
+      "title": "Experience",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Assistant Professor",
+          "subtitle": "Surajmal University, Kichha — Department of Electronics and Communication Engineering",
+          "period": "2014 - 2018",
+          "description": "Assistant Professor in the department of Electronics and Communication Engineering."
+        },
+        {
+          "title": "Assistant Professor",
+          "subtitle": "GET Group of Institutions, Bazpur, Uttarakhand",
+          "period": "2009 - 2012",
+          "description": "Taught undergraduate courses in instrumentation and related subjects."
+        }
+      ]
+    },
+    {
+      "id": "education",
+      "type": "timeline",
+      "title": "Education",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Ph.D.",
+          "subtitle": "SLIET, Longowal",
+          "period": "2018 - 2024",
+          "description": ""
+        },
+        {
+          "title": "M.Tech in Digital Communication",
+          "subtitle": "BTKIT, Dwarahat, Uttarakhand",
+          "period": "2012 - 2014",
+          "description": ""
+        },
+        {
+          "title": "B.Tech in Instrumentation Engineering",
+          "subtitle": "HNBGU, Srinagar, Uttarakhand",
+          "period": "2005 - 2009",
+          "description": ""
+        }
+      ]
+    },
+    {
+      "id": "courses",
+      "type": "cards",
+      "title": "Courses I Teach",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Machine Learning",
+          "description": "Supervised and unsupervised learning with weekly Python labs.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 6"
+          ]
+        },
+        {
+          "title": "Data Structures",
+          "description": "Arrays to graphs, taught through visual problem solving.",
+          "link": "",
+          "tags": [
+            "B.Tech",
+            "Semester 3"
+          ]
+        },
+        {
+          "title": "AI Tools for Teachers",
+          "description": "A faculty workshop on using AI assistants in everyday teaching.",
+          "link": "",
+          "tags": [
+            "Workshop"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "publications",
+      "type": "list",
+      "title": "Publications",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "title": "Personalised Feedback with Large Language Models in Programming Courses",
+          "subtitle": "International Conference on Computing Education",
+          "year": "2025",
+          "link": ""
+        },
+        {
+          "title": "Predicting Student Drop-out with Learning Analytics",
+          "subtitle": "Journal of Educational Technology",
+          "year": "2022",
+          "link": ""
+        }
+      ]
+    },
+    {
+      "id": "highlights",
+      "type": "stats",
+      "title": "Highlights",
+      "visible": true,
+      "body": "",
+      "items": [
+        {
+          "value": "12+",
+          "label": "Years teaching"
+        },
+        {
+          "value": "1500+",
+          "label": "Students taught"
+        },
+        {
+          "value": "15",
+          "label": "Research papers"
+        },
+        {
+          "value": "40",
+          "label": "Projects guided"
+        }
+      ]
+    },
+    {
+      "id": "contact",
+      "type": "contact",
+      "title": "Contact",
+      "visible": true,
+      "body": "Happy to talk about collaborations, guest lectures and student projects.",
+      "items": []
+    }
+  ]
+}
